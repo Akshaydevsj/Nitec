@@ -1,0 +1,20 @@
+.main-bg {
+
+    background-color : #F9F5F0
+}
+
+.nav-bg {
+
+    background-color: #D3DAD9;
+}
+
+.outline-number {
+
+    font-size: 40px;               
+    font-weight: bold;              
+    color: transparent;             
+    -webkit-text-stroke: 1px black;
+
+}
+
+
